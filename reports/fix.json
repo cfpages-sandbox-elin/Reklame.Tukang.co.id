@@ -1,0 +1,828 @@
+{
+  "site": "https://reklame.tukang.co.id",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/404/",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/",
+      "score": 61,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/branding-mobil/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/cart/",
+      "score": 61,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/",
+      "score": 61,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/feed/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/hello-world/",
+      "score": 63,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title"
+      ]
+    },
+    {
+      "url": "/home-2/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/katalog/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/neon-neon-box/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/neon-neon-flex/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/neon/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/order-sekarang/",
+      "score": 63,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title"
+      ]
+    },
+    {
+      "url": "/periklanan-baliho/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/periklanan-billboard/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/periklanan-videotron/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/periklanan/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/perizinan-pajak/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/product-category/accessories/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-category/men/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-category/men/page/1/",
+      "score": 62,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/product-category/men/page/2/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-category/women/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-category/women/page/1/",
+      "score": 62,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/product-category/women/page/2/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/anchor-bracelet/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/basic-gray-jeans/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/black-hoodie/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/black-over-the-shoulder-handbag/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/blue-denim-jeans/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/blue-denim-shorts/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/blue-hoodie/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/boho-bangle-bracelet/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/bright-gold-purse-with-chain/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/bright-red-bag/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/buddha-bracelet/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/dark-blue-denim-jeans/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/dark-brown-jeans/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/dark-gray-jeans/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/dnk-black-shoes/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/dnk-blue-shoes/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/dnk-cross-tshirt/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/dnk-green-shoes/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/dnk-red-shoes/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/dnk-tshirt/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/dnk-yellow-shoes/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/faint-washed-denim-blue-jeans/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/flamingo-tshirt/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/gray-pattern-tshirt/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/green-hoodie/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/lemons-tshirt/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/light-brown-purse/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/purple-tshirt/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/red-hoodie/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/slim-fit-blue-jeans/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product/white-underground-tshirt/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/signage-huruf-timbul/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/signage-papan-nama/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/signage-running-text/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/signage-totem-pole-sing/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/signage/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/store/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/store/page/1/",
+      "score": 62,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/store/page/2/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/store/page/3/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    }
+  ]
+}
